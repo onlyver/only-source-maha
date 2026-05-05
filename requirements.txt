@@ -1,0 +1,24 @@
+tgcrypto
+asyncio
+ffmpeg-python
+# py-tgcalls 2.x 依赖 ntgcalls>=2.0.7，该包仅支持 Python>=3.10（镜像需用 3.10+）
+# Pyrogram 锁定在 2.0.106，避免与 py-tgcalls 的 GroupcallForbidden 等导入不兼容
+Pyrogram==2.0.106
+py-tgcalls==2.2.10
+youtube-search-python
+yt_dlp
+youtube_dl
+youtube-search
+yt-dlp
+python-dotenv
+dnspython
+gitpython
+aiofiles
+aiohttp
+requests
+pillow
+heroku3
+motor
+psutil
+future
+wget
